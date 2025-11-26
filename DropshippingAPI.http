@@ -1,0 +1,6 @@
+@DropshippingAPI_HostAddress = http://localhost:5228
+
+GET {{DropshippingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
